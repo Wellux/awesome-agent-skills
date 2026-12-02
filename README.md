@@ -67,16 +67,18 @@ No time for 237 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Skill libraries](#skill-libraries) · 73<br><sub>[Official vendor skills](#official-vendor-skills) · [Engineering skill packs](#engineering-skill-packs) · [Multi-domain collections](#multi-domain-collections) · [Awesome skill and plugin lists](#awesome-skill-and-plugin-lists)</sub>
-- [Skill tooling](#skill-tooling) · 35<br><sub>[Specs, registries and installers](#specs-registries-and-installers) · [Skill builders and optimizers](#skill-builders-and-optimizers) · [Skill routing and management](#skill-routing-and-management)</sub>
-- [Skills for software work](#skills-for-software-work) · 43<br><sub>[Apple and mobile](#apple-and-mobile) · [Web, backend and cloud](#web-backend-and-cloud) · [Quality, review and ops](#quality-review-and-ops) · [Product and planning](#product-and-planning) · [Game development](#game-development)</sub>
-- [Subagents and roles](#subagents-and-roles) · 15<br><sub>[Subagent collections](#subagent-collections) · [Roles, personas and AI teams](#roles-personas-and-ai-teams)</sub>
-- [Rules and context](#rules-and-context) · 23<br><sub>[Rules files and AGENTS.md](#rules-files-and-agentsmd) · [Context engineering kits](#context-engineering-kits)</sub>
-- [Prompts and system prompts](#prompts-and-system-prompts) · 48<br><sub>[Prompt libraries](#prompt-libraries) · [System prompts](#system-prompts) · [Prompt engineering guides](#prompt-engineering-guides) · [Prompt tooling](#prompt-tooling)</sub>
+- [Skill libraries](#skill-libraries) · 73 · AI OS 4/5<br><sub>[Official vendor skills](#official-vendor-skills) · [Engineering skill packs](#engineering-skill-packs) · [Multi-domain collections](#multi-domain-collections) · [Awesome skill and plugin lists](#awesome-skill-and-plugin-lists)</sub>
+- [Skill tooling](#skill-tooling) · 35 · AI OS 5/5<br><sub>[Specs, registries and installers](#specs-registries-and-installers) · [Skill builders and optimizers](#skill-builders-and-optimizers) · [Skill routing and management](#skill-routing-and-management)</sub>
+- [Skills for software work](#skills-for-software-work) · 43 · AI OS 3/5<br><sub>[Apple and mobile](#apple-and-mobile) · [Web, backend and cloud](#web-backend-and-cloud) · [Quality, review and ops](#quality-review-and-ops) · [Product and planning](#product-and-planning) · [Game development](#game-development)</sub>
+- [Subagents and roles](#subagents-and-roles) · 15 · AI OS 3/5<br><sub>[Subagent collections](#subagent-collections) · [Roles, personas and AI teams](#roles-personas-and-ai-teams)</sub>
+- [Rules and context](#rules-and-context) · 23 · AI OS 5/5<br><sub>[Rules files and AGENTS.md](#rules-files-and-agentsmd) · [Context engineering kits](#context-engineering-kits)</sub>
+- [Prompts and system prompts](#prompts-and-system-prompts) · 48 · AI OS 4/5<br><sub>[Prompt libraries](#prompt-libraries) · [System prompts](#system-prompts) · [Prompt engineering guides](#prompt-engineering-guides) · [Prompt tooling](#prompt-tooling)</sub>
 
 ## Skill libraries
 
 The big shelves of official and community skills.
+
+**AI OS Rating 4/5 · Strong.** Proven skills to adopt before writing new ones.
 
 ### Official vendor skills
 
@@ -169,6 +171,8 @@ The big shelves of official and community skills.
 
 Make, find, test and sync skills.
 
+**AI OS Rating 5/5 · Core.** Make, test and sync skills across Claude Code, Codex and Hermes.
+
 ### Specs, registries and installers
 
 - **[skillshare](https://github.com/runkids/skillshare)** `★ 3.2k` · **Top pick.** Syncs skills, agents, MCP servers and plugins to all AI CLI tools with one command.
@@ -218,6 +222,8 @@ Make, find, test and sync skills.
 ## Skills for software work
 
 Platform and task skills for developers.
+
+**AI OS Rating 3/5 · Useful.** Useful for software work, myOS needs few of them.
 
 ### Apple and mobile
 
@@ -283,6 +289,8 @@ Platform and task skills for developers.
 
 Ready-made teammates you drop into a harness.
 
+**AI OS Rating 3/5 · Useful.** Ready-made roles, myOS keeps its own small set.
+
 ### Subagent collections
 
 - **[wshobson/agents](https://github.com/wshobson/agents)** `★ 42.6k` · **Top pick.** Agent plugin marketplace for Claude Code, Codex, Cursor, OpenCode, Copilot and Antigravity.
@@ -309,6 +317,8 @@ Ready-made teammates you drop into a harness.
 ## Rules and context
 
 What agents read before they touch your code.
+
+**AI OS Rating 5/5 · Core.** CLAUDE.md and AGENTS.md carry the same rules for every agent.
 
 ### Rules files and AGENTS.md
 
@@ -344,6 +354,8 @@ What agents read before they touch your code.
 ## Prompts and system prompts
 
 The text that steers models.
+
+**AI OS Rating 4/5 · Strong.** System prompts are the cheapest lever on quality.
 
 ### Prompt libraries
 
@@ -431,6 +443,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 2 archived repos are left out.
 
