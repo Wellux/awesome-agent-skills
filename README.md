@@ -107,6 +107,7 @@ The big shelves of official and community skills.
 - **[plugin-marketplace](https://github.com/xai-org/plugin-marketplace)** `★ 333` · Official plugin marketplace published by xAI.
 - **[adobe/skills](https://github.com/adobe/skills)** `★ 330` · Adobe's agent skills for Analytics, Workfront, Experience Manager, App Builder and Commerce.
 - **[OpenRouterTeam/skills](https://github.com/OpenRouterTeam/skills)** `★ 326` · Agent skills for building with OpenRouter's unified API for many AI models.
+- **[klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin)** · Official Kling AI skills and remote OAuth 2.1 MCP plugin for video, image, Element continuity and motion generation.
 
 ### Engineering skill packs
 
