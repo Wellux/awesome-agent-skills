@@ -147,6 +147,7 @@ The big shelves of official and community skills.
 - **[claude-code-skills](https://github.com/daymade/claude-code-skills)** `★ 1.5k` · Claude Code skills marketplace for development, research, content and floor plan searches.
 - **[aiwg](https://github.com/jmagly/aiwg)** `★ 230` · Agents, skills, rules and workflows for software, campaigns, incidents and research across AI tools.
 - **[a-bunch-of-skills](https://github.com/nateherkai/a-bunch-of-skills)** `★ 72` · Collection of custom Claude Code skills.
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) · MIT-licensed Agent Skill (`skills/imba-agent/SKILL.md`, `npx skills add IMBAwallet/agent-mcp --skill imba-agent`) and MCP servers for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT screening (zero crypto withdrawals).
 
 ### Awesome skill and plugin lists
 
