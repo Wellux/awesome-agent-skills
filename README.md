@@ -411,7 +411,7 @@ The text that steers models.
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,512 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,513 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
@@ -419,8 +419,8 @@ Every list comes from the same 7,512 starred repos, sorted by the job they do. E
 | **[awesome-coding-agents](https://github.com/Wellux/awesome-coding-agents)** | Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides. | 544 |
 | **awesome-agent-skills** (you are here) | Skill libraries, SKILL.md tooling, subagents, rules files, prompts and system prompts. | 245 |
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
-| **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 317 |
-| **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 430 |
+| **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 315 |
+| **[awesome-agent-engineering](https://github.com/Wellux/awesome-agent-engineering)** | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 429 |
 | **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 633 |
 | **[awesome-ai-creator-stack](https://github.com/Wellux/awesome-ai-creator-stack)** | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
 | **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 240 |
